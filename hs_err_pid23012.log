@@ -1,0 +1,264 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 67108864 bytes. Error detail: G1 virtual space
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   This process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (os_windows.cpp:3630), pid=23012, tid=24376
+#
+# JRE version:  (17.0.21.1+2) (build )
+# Java VM: OpenJDK 64-Bit Server VM (17.0.21.1+2, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Xmx64m -Xms64m -Dorg.gradle.appname=gradlew C:\Users\msi\AndroidStudioProjects\TP6\\gradle\wrapper\gradle-wrapper.jar --gradle-user-home .gradle-user-home assembleDebug
+
+Host: 13th Gen Intel(R) Core(TM) i5-13420H, 12 cores, 23G,  Windows 11 , 64 bit Build 26100 (10.0.26100.9711)
+Time: Sun Dec  6 17:32:00 2026 Afr. centrale Ouest elapsed time: 0.029614 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000023184e50250):  JavaThread "Unknown thread" [_thread_in_vm, id=24376, stack(0x000000b12d000000,0x000000b12d100000)]
+
+Stack: [0x000000b12d000000,0x000000b12d100000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x688aa9]
+V  [jvm.dll+0x83e665]
+V  [jvm.dll+0x8400de]
+V  [jvm.dll+0x840763]
+V  [jvm.dll+0x248b8f]
+V  [jvm.dll+0x685869]
+V  [jvm.dll+0x67a62a]
+V  [jvm.dll+0x309027]
+V  [jvm.dll+0x310616]
+V  [jvm.dll+0x360afe]
+V  [jvm.dll+0x360d3d]
+V  [jvm.dll+0x2e00ac]
+V  [jvm.dll+0x2e0fb8]
+V  [jvm.dll+0x81152b]
+V  [jvm.dll+0x36e781]
+V  [jvm.dll+0x7f00d5]
+V  [jvm.dll+0x3f436b]
+V  [jvm.dll+0x3f5e51]
+C  [jli.dll+0x52dc]
+C  [ucrtbase.dll+0x2cd30]
+C  [KERNEL32.DLL+0x2dda7]
+C  [ntdll.dll+0x7ee4c]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ffc089dcf98, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+
+Other Threads:
+  0x0000023184e72b10 GCTaskThread "GC Thread#0" [stack: 0x000000b12d100000,0x000000b12d200000] [id=26520]
+  0x0000023184e74170 ConcurrentGCThread "G1 Main Marker" [stack: 0x000000b12d200000,0x000000b12d300000] [id=8024]
+  0x0000023184e75ab0 ConcurrentGCThread "G1 Conc#0" [stack: 0x000000b12d300000,0x000000b12d400000] [id=22504]
+
+[error occurred during error reporting (printing all threads), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffc08190bd7]
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x0000023184e4df70] Heap_lock - owner thread: 0x0000023184e50250
+
+Heap address: 0x00000000fc000000, size: 64 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+<Empty>
+
+Heap:
+ garbage-first heap   total 0K, used 0K [0x00000000fc000000, 0x0000000100000000)
+  region size 1024K, 0 young (0K), 0 survivors (0K)
+
+[error occurred during error reporting (printing heap information), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffc085820e9]
+
+GC Heap History (0 events):
+No events
+
+Dll operation events (1 events):
+Event: 0.017 Loaded shared library C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin\java.dll
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Memory protections (0 events):
+No events
+
+Nmethod flushes (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff633b90000 - 0x00007ff633b9e000 	C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin\java.exe
+0x00007ffcfbe40000 - 0x00007ffcfc0a8000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffcfb380000 - 0x00007ffcfb44b000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffcf9030000 - 0x00007ffcf9431000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffcf94f0000 - 0x00007ffcf963c000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffc5d7f0000 - 0x00007ffc5d80e000 	C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin\VCRUNTIME140.dll
+0x00007ffc5d480000 - 0x00007ffc5d498000 	C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin\jli.dll
+0x00007ffcfa960000 - 0x00007ffcfab37000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffcf99a0000 - 0x00007ffcf99c7000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffcfb930000 - 0x00007ffcfb95b000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffcf97e0000 - 0x00007ffcf990a000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffce0040000 - 0x00007ffce02d1000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.9711_none_3e07b8b0e334e825\COMCTL32.dll
+0x00007ffcf9440000 - 0x00007ffcf94e3000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffcfb6b0000 - 0x00007ffcfb759000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffcfb670000 - 0x00007ffcfb6a1000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffcce6d0000 - 0x00007ffcce6dc000 	C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin\vcruntime140_1.dll
+0x00007ffc54520000 - 0x00007ffc545ad000 	C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin\msvcp140.dll
+0x00007ffc07ea0000 - 0x00007ffc08b11000 	C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin\server\jvm.dll
+0x00007ffcfa0f0000 - 0x00007ffcfa1ac000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffcf9f30000 - 0x00007ffcf9fd8000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffcfb760000 - 0x00007ffcfb878000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffcfab40000 - 0x00007ffcfabc1000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffcf8840000 - 0x00007ffcf889e000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007ffcf01e0000 - 0x00007ffcf01eb000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffced370000 - 0x00007ffced3a7000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffcf8820000 - 0x00007ffcf8835000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007ffcf7c90000 - 0x00007ffcf7cab000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffcce690000 - 0x00007ffcce69a000 	C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin\jimage.dll
+0x00007ffcf5f60000 - 0x00007ffcf61ac000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ffcfa4f0000 - 0x00007ffcfa87b000 	C:\WINDOWS\System32\combase.dll
+0x00007ffcfa880000 - 0x00007ffcfa959000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffccf170000 - 0x00007ffccf1ab000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ffcf99d0000 - 0x00007ffcf9a7c000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ffc5d2f0000 - 0x00007ffc5d315000 	C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin\java.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.9711_none_3e07b8b0e334e825;C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin\server
+
+VM Arguments:
+jvm_args: -Xmx64m -Xms64m -Dorg.gradle.appname=gradlew 
+java_command: C:\Users\msi\AndroidStudioProjects\TP6\\gradle\wrapper\gradle-wrapper.jar --gradle-user-home .gradle-user-home assembleDebug
+java_class_path (initial): C:\Users\msi\AndroidStudioProjects\TP6\\gradle\wrapper\gradle-wrapper.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 3                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 10                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 67108864                                  {product} {command line}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 67108864                                  {product} {command line}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 67108864                                  {product} {command line}
+    uintx NonNMethodCodeHeapSize                   = 5839372                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122909434                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122909434                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 67108864                               {manageable} {ergonomic}
+     bool UseCompressedClassPointers               = true                           {product lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\
+PATH=C:\Users\msi\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\msi\.codex\tmp\arg0-windows\codex-arg0HnOJGA;C:\Users\msi\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\msi\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\msi\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\msi\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\tectonic;C:\Users\msi\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin;C:\Users\msi\AppData\Local\Programs\Python\Python314\Scripts\;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files (x86)\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Users\msi\AppData\Local\Programs\Python\Python314\;C:\xampp\php;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Users\msi\AppData\Local\agy\bin;C:\Users\msi\AppData\Local\Programs\Python\Launcher\;C:\Users\msi\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\msi\AppData\Local\Microsoft\WindowsApps;C:\Users\msi\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\msi\AppData\Roaming\npm;C:\Users\msi\AppData\Local\ComposerSetup\bin;C:\Users\msi\AppData\Roaming\Composer\vendor\bin;C:\Users\msi\AppData\Local\Programs\Ollama;C:\Users\msi\.local\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\Program Files\Java\jdk1.8.0_202\bin;D:\cursor\resources\app\bin;D:\Apache\Maven\apache-maven-3.9.16\bin;D:\Apache\Maven\apache-maven-3.9.16\bin;C:\Users\msi\AppData\Local\agy\bin;C:\Users\msi\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\msi\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\msi\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Program Files\WindowsApps\OpenAI.Codex_26.1201.5006.0_x64__2p2nqsd0c76g0\app\resources
+USERNAME=msi
+SHELL=C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+LANG=C.UTF-8
+LC_ALL=C.UTF-8
+LC_CTYPE=C.UTF-8
+TERM=dumb
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+TMP=C:\Users\msi\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{c9e8b879-781b-4182-981f-79bf6e960907}\Temp
+TEMP=C:\Users\msi\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{c9e8b879-781b-4182-981f-79bf6e960907}\Temp
+
+
+
+Periodic native trim disabled
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.9711)
+OS uptime: 0 days 20:38 hours
+Hyper-V role detected
+
+CPU: total 12 (initial active 12) (6 cores per cpu, 2 threads per core) family 6 model 186 stepping 2 microcode 0x410e, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, clwb, hv
+Processor Information for processor 0
+  Max Mhz: 2100, Current Mhz: 2100, Mhz Limit: 2100
+Processor Information for processor 1
+  Max Mhz: 2100, Current Mhz: 2100, Mhz Limit: 2100
+Processor Information for processor 2
+  Max Mhz: 2100, Current Mhz: 2100, Mhz Limit: 2100
+Processor Information for processor 3
+  Max Mhz: 2100, Current Mhz: 1453, Mhz Limit: 2100
+Processor Information for processor 4
+  Max Mhz: 2100, Current Mhz: 2100, Mhz Limit: 2100
+Processor Information for processor 5
+  Max Mhz: 2100, Current Mhz: 2100, Mhz Limit: 2100
+Processor Information for processor 6
+  Max Mhz: 2100, Current Mhz: 2100, Mhz Limit: 2100
+Processor Information for processor 7
+  Max Mhz: 2100, Current Mhz: 2100, Mhz Limit: 2100
+Processor Information for processor 8
+  Max Mhz: 2100, Current Mhz: 2100, Mhz Limit: 2100
+Processor Information for processor 9
+  Max Mhz: 2100, Current Mhz: 2100, Mhz Limit: 2100
+Processor Information for processor 10
+  Max Mhz: 2100, Current Mhz: 1540, Mhz Limit: 2100
+Processor Information for processor 11
+  Max Mhz: 2100, Current Mhz: 2100, Mhz Limit: 2100
+
+Memory: 4k page, system-wide physical 24279M (3254M free)
+TotalPageFile size 28035M (AvailPageFile size 18M)
+current process WorkingSet (physical memory assigned to process): 12M, peak: 12M
+current process commit charge ("private bytes"): 64M, peak: 127M
+
+vm_info: OpenJDK 64-Bit Server VM (17.0.21.1+2) for windows-amd64 JRE (17.0.21.1+2), built on Nov 18 2026 00:32:11 by "admin" with MS VC++ 17.12 (VS2022)
+
+END.
